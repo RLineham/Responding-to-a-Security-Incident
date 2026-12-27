@@ -6,8 +6,9 @@ Ticket Details:
 | --- | --- | --- | --- | --- |
 | A-2703 | SERVER-MAIL Phishing attempt possible download of malware | Medium | The user may have opened a malicious email and opened attachments or clicked links. | Escalated |
 
-Ticket comments:
-Alert severity high: the attached file is a known malicious file (verified checking the hash in VirusTotal) and may have been downloaded to a device on the network. The sender details and grammatical errors in the main body of the email also indicate this has been sent by a malicious actor. I escalated the ticket and notified a level-two SOC analyst of the ticket escalation.
+| Ticket comments: |
+| --- |
+| Alert severity high: the attached file is a known malicious file (verified checking the hash in VirusTotal) and may have been downloaded to a device on the network. The sender details and grammatical errors in the main body of the email also indicate this has been sent by a malicious actor. I escalated the ticket and notified a level-two SOC analyst of the ticket escalation. |
 
 Additional information:
 Known malicious file hash: 54e6ea47eb04634d3e87fd7787e2136ccfbcc80ade34f246a12cf93bab527f6b
