@@ -16,13 +16,19 @@ Ticket Details:
 54e6ea47eb04634d3e87fd7787e2136ccfbcc80ade34f246a12cf93bab527f6b
 
 -------------------------------------------------
-# Email:
+
+### Email:
 From: Def Communications <76tguyhh6tgftrt7tg.su>  <114.114.114.114>
 Sent: Wednesday, July 20, 2022 09:30:14 AM
 To: <hr@inergy.com> <176.157.125.93> Subject: Re: Infrastructure Egnieer role
 
-Dear HR at Ingergy,  I am writing for to express my interest in the engineer role posted from the website.  There is attached my resume and cover letter. For privacy, the file is password protected. Use the password paradise10789 to open.   Thank you,  Clyde West
+Dear HR at Ingergy, 		
+I am writing for to express my interest in the engineer role posted from the website. 
+There is attached my resume and cover letter. For privacy, the file is password protected. Use the password paradise10789 to open.  		
+Thank you, 
+Clyde West
 Attachment: filename="bfsvc.exe"
+
 -----------------------------------------------
 
 # Incident Handler's Journal
@@ -50,6 +56,6 @@ Attachment: filename="bfsvc.exe"
 5. Message body: Grammatical and spelling errors
 6. Attachments or links.
 	•	Attachment: filename="bfsvc.exe"
-	•	Known malicious file hash: Confirmed malware <54e6ea47eb04634d3e87fd7787e2136ccfbcc80ade34f246a12cf93bab527f6b>
+	•	Known malicious file hash: (Confirmed malware) 54e6ea47eb04634d3e87fd7787e2136ccfbcc80ade34f246a12cf93bab527f6b
 
 Findings: Due to the nature of the incident and that the attachment is confirmed malicious software, this ticket must be escalated. I escalated the ticket and notified a level-two SOC analyst of the ticket escalation. |
