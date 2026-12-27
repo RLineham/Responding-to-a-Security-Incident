@@ -37,12 +37,7 @@ Attachment: filename="bfsvc.exe"
 | --- | --- |
 | Description | Use a playbook to respond to a phishing incident |
 | Tool(s) used | SIEM Alerts. Ticketing. Playbooks. |
-| The 5 W's | Capture the 5 W's of an incident.
-	•	Who: External Malicious actor
-	•	What: SERVER-MAIL Phishing attempt possible download of malware, The user may have opened a malicious email and opened attachments or clicked links.
-	•	When: July 20, 2022 09:30:14 AM
-	•	Where: malicious email received into one inbox <hr@inergy.com> <176.157.125.93>. Malicious email opened and file possibly downloaded on one device.
-	•	Why: malicious email containing attachment reached receivers inbox because mail filtering rules either were not in use or did not detect the malicious email, possibly due to a misconfiguration. |
+| The 5 W's | Capture the 5 W's of an incident.<br>Who: External Malicious actor<br>What: SERVER-MAIL Phishing attempt possible download of malware, The user may have opened a malicious email and opened attachments or clicked links.<br>When: July 20, 2022 09:30:14 AM<br>Where: malicious email received into one inbox <hr@inergy.com> <176.157.125.93>. Malicious email opened and file possibly downloaded on one device.<br>Why: malicious email containing attachment reached receivers inbox because mail filtering rules either were not in use or did not detect the malicious email, possibly due to a misconfiguration. |
 | Additional notes | 1. Alert severity
 	•	High: Requires immediate escalation to the appropriate security personnel
 2. Receiver details
