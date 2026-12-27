@@ -1,4 +1,4 @@
-[<Back to Portfolio](https://github.com/RLineham/RLineham)
+[<Back to Profile](https://github.com/RLineham/RLineham)
 # Responding to an Incident
 Responding to a ticket.
 
