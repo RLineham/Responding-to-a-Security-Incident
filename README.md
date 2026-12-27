@@ -10,11 +10,14 @@ Ticket Details:
 | --- |
 | Alert severity high: the attached file is a known malicious file (verified checking the hash in VirusTotal) and may have been downloaded to a device on the network. The sender details and grammatical errors in the main body of the email also indicate this has been sent by a malicious actor. I escalated the ticket and notified a level-two SOC analyst of the ticket escalation. |
 
-Additional information:
-Known malicious file hash: 54e6ea47eb04634d3e87fd7787e2136ccfbcc80ade34f246a12cf93bab527f6b
+## Additional information:
+
+### Known malicious file hash: 
+54e6ea47eb04634d3e87fd7787e2136ccfbcc80ade34f246a12cf93bab527f6b
 
 -------------------------------------------------
-Email: From: Def Communications <76tguyhh6tgftrt7tg.su>  <114.114.114.114>
+# Email:
+From: Def Communications <76tguyhh6tgftrt7tg.su>  <114.114.114.114>
 Sent: Wednesday, July 20, 2022 09:30:14 AM
 To: <hr@inergy.com> <176.157.125.93> Subject: Re: Infrastructure Egnieer role
 
